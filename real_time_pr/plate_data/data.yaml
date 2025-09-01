@@ -1,0 +1,13 @@
+train: D:/Ibrahim/computer-vision/pj10_real_time_p_r/plate_data/train/images
+val: D:/Ibrahim/computer-vision/pj10_real_time_p_r/plate_data/valid/images
+test: D:/Ibrahim/computer-vision/pj10_real_time_p_r/plate_data/test/images
+
+nc: 1
+names: ['License_Plate']
+
+roboflow:
+  workspace: roboflow-universe-projects
+  project: license-plate-recognition-rxg4e
+  version: 4
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/roboflow-universe-projects/license-plate-recognition-rxg4e/dataset/4
